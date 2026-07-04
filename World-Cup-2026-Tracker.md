@@ -1,5 +1,3 @@
-World Cup 2026 Tracker
-
 Features:
 
 * Full 104-match schedule
@@ -11,3 +9,4 @@ Features:
 * Tournament statistics
 * Match ticker
 * Timezone support
+
